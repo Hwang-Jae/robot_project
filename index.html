@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 로봇활용 제조혁신 프로젝트</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Rajdhani:wght@500;600;700&display=swap');
+        
+        body { font-family: 'Noto Sans KR', sans-serif; }
+        .font-tech { font-family: 'Rajdhani', sans-serif; }
+        
+        /* Hero Background Animation */
+        .hero-bg {
+            background: linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.8)), 
+                        url('https://images.unsplash.com/photo-1565514020176-88849646d623?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .gradient-text {
+            background: linear-gradient(to right, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-slate-900/90 backdrop-blur-sm text-white border-b border-slate-700">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <i class="fas fa-robot text-sky-400 text-2xl"></i>
+                <span class="text-xl font-bold font-tech tracking-wider">ROBOT INNOVATION 2026</span>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#about" class="hover:text-sky-400 transition">사업개요</a>
+                <a href="#models" class="hover:text-sky-400 transition">핵심기술</a>
+                <a href="#synergy" class="hover:text-sky-400 transition">시너지</a>
+                <a href="#budget" class="hover:text-sky-400 transition">예산계획</a>
+                <a href="#roadmap" class="hover:text-sky-400 transition">로드맵</a>
+            </div>
+            <button class="md:hidden text-2xl"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-bg min-h-screen flex items-center justify-center relative">
+        <div class="absolute bottom-0 left-0 w-full h-24 bg-gradient-to-t from-slate-50 to-transparent"></div>
+        
+        <div class="container mx-auto px-6 text-center text-white" data-aos="fade-up" data-aos-duration="1000">
+            <span class="inline-block py-1 px-3 rounded-full bg-sky-500/20 border border-sky-400 text-sky-300 text-sm font-bold mb-6 tracking-wide">
+                2026 로봇활용 제조혁신 지원사업 기획안
+            </span>
+            <h1 class="text-5xl md:text-7xl font-black mb-6 leading-tight">
+                DIGITAL TWIN <br>
+                <span class="gradient-text">& AI VISION ASSEMBLY</span>
+            </h1>
+            <p class="text-lg md:text-2xl text-slate-300 mb-10 max-w-3xl mx-auto font-light">
+                표준공정모델 <strong>#25(유연생산)</strong>와 <strong>#22(정밀조립)</strong>의 융합.<br>
+                자동차 부품 제조의 <strong>다품종 혼류 생산</strong>과 <strong>무결점 품질</strong>을 실현합니다.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#about" class="bg-sky-500 hover:bg-sky-600 text-white font-bold py-4 px-10 rounded-full transition shadow-lg shadow-sky-500/30">
+                    프로젝트 자세히 보기
+                </a>
+                <a href="#budget" class="bg-transparent border-2 border-slate-400 hover:border-white hover:text-white text-slate-300 font-bold py-4 px-10 rounded-full transition">
+                    예산 계획 확인
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section 1: Overview -->
+    <section id="about" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-20" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 text-slate-900">Why Innovation?</h2>
+                <div class="w-20 h-1 bg-sky-500 mx-auto rounded"></div>
+                <p class="mt-6 text-slate-600 max-w-2xl mx-auto">
+                    자동차 산업의 트렌드는 <strong>초개인화</strong>와 <strong>빠른 모델 변경</strong>입니다.<br>
+                    기존의 경직된 라인으로는 대응할 수 없는 한계를 두 가지 혁신 기술로 극복합니다.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+                <!-- Feature 1 -->
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 card-hover transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-2xl flex items-center justify-center text-3xl mx-auto mb-6">
+                        <i class="fas fa-random"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">유연 생산성 확보</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        디지털 트윈 기반 원격 티칭으로<br>
+                        모델 변경 시 셋업 시간을<br>
+                        획기적으로 단축합니다.
+                    </p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 card-hover transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-2xl flex items-center justify-center text-3xl mx-auto mb-6">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">초정밀 품질 관리</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        AI 비전 시스템이 미세 부품을<br>
+                        실시간 인식하고 정밀하게 조립하여<br>
+                        불량률 0%에 도전합니다.
+                    </p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 card-hover transition duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 bg-indigo-100 text-indigo-600 rounded-2xl flex items-center justify-center text-3xl mx-auto mb-6">
+                        <i class="fas fa-coins"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">비용 최적화</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        국비 50% 지원을 활용하여<br>
+                        최소한의 투자로 첨단 스마트<br>
+                        제조 라인을 구축합니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Core Models -->
+    <section id="models" class="py-24 bg-slate-900 text-white relative overflow-hidden">
+        <!-- Decoration -->
+        <div class="absolute top-0 right-0 w-1/2 h-full bg-slate-800/50 skew-x-12 transform origin-top translate-x-32"></div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="mb-16">
+                <span class="text-sky-400 font-bold tracking-widest text-sm uppercase">Standard Process Models</span>
+                <h2 class="text-4xl font-bold mt-2">Core Technologies</h2>
+            </div>
+
+            <!-- Model 25 -->
+            <div class="flex flex-col md:flex-row items-center gap-12 mb-24" data-aos="fade-right">
+                <div class="w-full md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Digital Twin" class="rounded-xl shadow-2xl shadow-sky-900/50 grayscale hover:grayscale-0 transition duration-500">
+                </div>
+                <div class="w-full md:w-1/2 space-y-6">
+                    <div class="inline-flex items-center gap-2 bg-slate-800 px-4 py-2 rounded-full border border-slate-700">
+                        <span class="w-2 h-2 rounded-full bg-sky-500"></span>
+                        <span class="text-xs font-mono text-slate-300">표준공정모델 #25</span>
+                    </div>
+                    <h3 class="text-3xl font-bold leading-tight">디지털 트윈 기반<br><span class="text-sky-400">온라인 티칭 & 혼류생산</span></h3>
+                    <p class="text-slate-400 text-lg">
+                        가상 공간(Digital Twin)에서 로봇 경로를 미리 생성하고 검증합니다. 
+                        물리적 생산 라인을 멈추지 않고 신규 차종을 준비할 수 있어 
+                        <strong>라인 가동률을 극대화</strong>합니다.
+                    </p>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3 text-slate-300">
+                            <i class="fas fa-check-circle text-sky-500"></i> 뿌리(금속/플라스틱) 가공 및 로딩/언로딩 최적화
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-300">
+                            <i class="fas fa-check-circle text-sky-500"></i> 다종 바이스 및 트롤리 시스템 연동
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Model 22 -->
+            <div class="flex flex-col md:flex-row-reverse items-center gap-12" data-aos="fade-left">
+                <div class="w-full md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="AI Assembly" class="rounded-xl shadow-2xl shadow-emerald-900/50 grayscale hover:grayscale-0 transition duration-500">
+                </div>
+                <div class="w-full md:w-1/2 space-y-6 md:text-right">
+                    <div class="inline-flex items-center gap-2 bg-slate-800 px-4 py-2 rounded-full border border-slate-700 ml-auto">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                        <span class="text-xs font-mono text-slate-300">표준공정모델 #22</span>
+                    </div>
+                    <h3 class="text-3xl font-bold leading-tight">AI 비전 기반<br><span class="text-emerald-400">인서트 정밀 조립</span></h3>
+                    <p class="text-slate-400 text-lg">
+                        무작위로 공급되는 미세 부품을 AI가 인식하고, 힘(Force) 제어 로봇이 
+                        사람의 손끝 감각처럼 정밀하게 조립합니다. 
+                        <strong>조립 불량 제로화</strong>의 핵심 솔루션입니다.
+                    </p>
+                    <ul class="space-y-3 inline-block text-left">
+                        <li class="flex items-center gap-3 text-slate-300">
+                            <i class="fas fa-check-circle text-emerald-500"></i> 3D/2D AI 비전 기반 부품 인식 및 정렬
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-300">
+                            <i class="fas fa-check-circle text-emerald-500"></i> 힘 센서(Force Sensor)를 통한 삽입 불량 방지
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Synergy Scenario -->
+    <section id="synergy" class="py-24 bg-slate-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Operational Scenario</h2>
+                <p class="text-slate-600">두 가지 기술이 현장에서 어떻게 유기적으로 작동하는지 확인하세요.</p>
+            </div>
+
+            <div class="relative">
+                <!-- Connecting Line (Desktop) -->
+                <div class="hidden md:block absolute top-1/2 left-0 w-full h-1 bg-slate-200 -z-10 transform -translate-y-1/2"></div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                    <!-- Step 1 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-blue-500 relative" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 w-8 h-8 bg-blue-500 text-white rounded-full flex items-center justify-center font-bold">1</div>
+                        <h4 class="font-bold text-lg mb-2 mt-2">가상 티칭 (준비)</h4>
+                        <p class="text-sm text-slate-500">신규 차종 데이터를 디지털 트윈에 로드하여 로봇 경로 생성</p>
+                    </div>
+                    
+                    <!-- Step 2 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-indigo-500 relative" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 w-8 h-8 bg-indigo-500 text-white rounded-full flex items-center justify-center font-bold">2</div>
+                        <h4 class="font-bold text-lg mb-2 mt-2">AI 부품 인식</h4>
+                        <p class="text-sm text-slate-500">공급된 부품의 위치와 각도를 AI 비전이 실시간 파악</p>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-purple-500 relative" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 w-8 h-8 bg-purple-500 text-white rounded-full flex items-center justify-center font-bold">3</div>
+                        <h4 class="font-bold text-lg mb-2 mt-2">정밀 조립 (실행)</h4>
+                        <p class="text-sm text-slate-500">로봇이 부품을 파지하고 힘 센서를 이용해 사출물에 정밀 삽입</p>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-emerald-500 relative" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 w-8 h-8 bg-emerald-500 text-white rounded-full flex items-center justify-center font-bold">4</div>
+                        <h4 class="font-bold text-lg mb-2 mt-2">품질 검사 (완료)</h4>
+                        <p class="text-sm text-slate-500">조립 즉시 비전 검사 수행, 양품만 다음 공정으로 배출</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Budget -->
+    <section id="budget" class="py-24 bg-white">
+        <div class="container mx-auto px-6 max-w-5xl">
+            <div class="flex flex-col md:flex-row gap-12 items-start">
+                <div class="w-full md:w-1/3" data-aos="fade-right">
+                    <h2 class="text-3xl font-bold mb-4">Investment Plan</h2>
+                    <p class="text-slate-600 mb-6">
+                        정부 지원금 최대 한도인 2.5억 원을 활용하여 총 5억 원 규모의 
+                        고도화 시스템을 구축합니다.
+                    </p>
+                    <div class="bg-slate-50 p-6 rounded-xl border border-slate-200">
+                        <div class="text-sm text-slate-500 mb-1">총 사업비</div>
+                        <div class="text-4xl font-bold text-slate-900">5.0 억 원</div>
+                        <div class="w-full bg-slate-200 h-2 mt-4 rounded-full overflow-hidden flex">
+                            <div class="w-1/2 bg-blue-500"></div>
+                            <div class="w-1/2 bg-slate-400"></div>
+                        </div>
+                        <div class="flex justify-between text-xs mt-2 font-medium">
+                            <span class="text-blue-600">국비 50%</span>
+                            <span class="text-slate-500">민간 50%</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="w-full md:w-2/3" data-aos="fade-left">
+                    <div class="overflow-hidden rounded-xl border border-slate-200 shadow-sm">
+                        <table class="w-full text-left border-collapse">
+                            <thead class="bg-slate-50 text-slate-600 font-semibold text-sm">
+                                <tr>
+                                    <th class="p-4 border-b">항목 (Category)</th>
+                                    <th class="p-4 border-b">상세 내역</th>
+                                    <th class="p-4 border-b text-right">예상 금액</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-sm text-slate-700 divide-y divide-slate-100">
+                                <tr>
+                                    <td class="p-4 font-bold text-blue-900">로봇 시스템 구축비</td>
+                                    <td class="p-4">다관절 로봇 2대, 협동로봇 1대, 그리퍼, 트롤리</td>
+                                    <td class="p-4 text-right">3.5 억 원</td>
+                                </tr>
+                                <tr class="bg-blue-50/30">
+                                    <td class="p-4 font-bold text-blue-900">AI S/W 개발비</td>
+                                    <td class="p-4">AI 비전 알고리즘, 디지털 트윈 인터페이스 개발</td>
+                                    <td class="p-4 text-right">0.7 억 원</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 font-bold text-slate-700">안전/주변 설비</td>
+                                    <td class="p-4">안전 펜스, 인터락, 센서, 전기 공사</td>
+                                    <td class="p-4 text-right">0.5 억 원</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 font-bold text-slate-700">기타 비용</td>
+                                    <td class="p-4">엔지니어링 컨설팅, 감리비</td>
+                                    <td class="p-4 text-right">0.3 억 원</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Roadmap -->
+    <section id="roadmap" class="py-24 bg-slate-900 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-16">Project Timeline (2026)</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+                <!-- Jan -->
+                <div class="relative p-6 border border-slate-700 rounded-lg hover:border-sky-500 transition group" data-aos="fade-up" data-aos-delay="0">
+                    <div class="text-sky-500 font-bold mb-2">1월 ~ 2월</div>
+                    <h3 class="text-lg font-bold mb-2 text-white group-hover:text-sky-400">신청 및 협약</h3>
+                    <p class="text-xs text-slate-400">사업계획서 제출<br>공급기업 매칭</p>
+                </div>
+                <!-- Mar -->
+                <div class="hidden md:flex items-center justify-center text-slate-600"><i class="fas fa-chevron-right"></i></div>
+                
+                <!-- Apr -->
+                <div class="relative p-6 border border-slate-700 rounded-lg hover:border-sky-500 transition group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-sky-500 font-bold mb-2">3월 ~ 4월</div>
+                    <h3 class="text-lg font-bold mb-2 text-white group-hover:text-sky-400">평가 및 선정</h3>
+                    <p class="text-xs text-slate-400">발표/현장 평가<br>최종 협약 체결</p>
+                </div>
+                <!-- May -->
+                <div class="hidden md:flex items-center justify-center text-slate-600"><i class="fas fa-chevron-right"></i></div>
+
+                <!-- Nov -->
+                <div class="relative p-6 border border-slate-700 rounded-lg hover:border-emerald-500 transition group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-emerald-500 font-bold mb-2">5월 ~ 11월</div>
+                    <h3 class="text-lg font-bold mb-2 text-white group-hover:text-emerald-400">구축 및 완료</h3>
+                    <p class="text-xs text-slate-400">로봇 시스템 설치<br>AI 모델 최적화/감리</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-6 md:mb-0">
+                <div class="flex items-center gap-2 mb-2">
+                    <i class="fas fa-robot text-sky-600 text-xl"></i>
+                    <span class="text-lg font-bold text-white font-tech">ROBOT INNOVATION 2026</span>
+                </div>
+                <p class="text-sm">자동차 부품 제조 혁신을 위한 스마트 팩토리 파트너</p>
+            </div>
+            <div class="flex gap-4">
+                <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-sky-600 hover:text-white transition"><i class="fas fa-envelope"></i></a>
+                <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-sky-600 hover:text-white transition"><i class="fas fa-phone"></i></a>
+                <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-sky-600 hover:text-white transition"><i class="fas fa-print"></i></a>
+            </div>
+        </div>
+        <div class="text-center text-xs mt-8 text-slate-600">
+            &copy; 2026 Robot Utilization Manufacturing Innovation Project. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            once: true,
+            offset: 100,
+            duration: 800,
+            easing: 'ease-out-cubic',
+        });
+    </script>
+</body>
+</html>
